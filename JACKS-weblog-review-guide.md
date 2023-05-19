@@ -1,21 +1,22 @@
-JACKS weblog review guide (will be added to the JACKS DR github wiki)
-
 Showcase: https://github.com/ACES-CMZ/reduction_JACKS/issues/10
+
 Weblog: https://mills.ku.edu/JACKS/2022_12_20_T22_25_18.828/pipeline-20221220T225107/html/
 
-Homepage:
+# Homepage:
 
-Some useful information: project code, PI name, observation start/end time, CASA/pipeline version (and the environment)
-QA notes from the NRAO staff, potentially useful are the ‘Issues noted but not flagged by staff’.
+Some useful information: 
+- Project code, PI name, observation start/end time, CASA/pipeline version (and the environment)
+- QA notes from the NRAO staff, potentially useful are the ‘Issues noted but not flagged by staff’.
 
 If there are multiple executions, we should see a summary for each of them. For JACKS, we only have a single execution for each scheduling block.
 Click into the execution link and you will find a lot of information about the observation, which may be useful later.
 
 For example:
-Click on the ‘listobs output’ and see the content of the ‘listobs’ file.
-Click on the ‘Spatial Setup’ to see the coordinates of the pointings.
-Click on the ‘Antenna Setup’ to see the locations of the antennas, the uv coverage, and the baseline statistics.
-By Topic:
+- Click on the ‘listobs output’ and see the content of the ‘listobs’ file.
+- Click on the ‘Spatial Setup’ to see the coordinates of the pointings.
+- Click on the ‘Antenna Setup’ to see the locations of the antennas, the uv coverage, and the baseline statistics.
+
+# By Topic:
 Highlights of errors/warnings during the pipeline run
 
 
@@ -26,7 +27,7 @@ Data flagged in the amp/bandpass calibrator 3C286: antennas ea08 and ea26. Then 
 For the phase calibrator J1744, in general the flagging fraction is <50%. Some antennas have higher flagging fractions (>50%), e.g., ea01, ea14, ea15, ea22, ea27. This likely leads to additional flagging for the science targets, because the science targets have to be bracketed by observations of phase calibrators, and if any phase calibration data were flagged, then the science target data in between have to be flagged as well.
 Scroll down and you will find science targets data of these antennas are flagged.
 
-By Task:
+# By Task:
 
 The most important/tricky part?
 Things to look out for:
@@ -41,12 +42,13 @@ What is the beam size of the phase calibrator image? (This probably would be the
 Examples:
 This plot in 17, an antenna shows strange behavior in phase vs. frequency (the yellow dots): bad bandpass solutions for this antenna?
 
-Other notes:
-In ‘15. RFI Flagging’: If a file with continuum regions is specified, then the task will only flag those spw and frequency ranges per the pipeline spectral line heuristics. – is this what we need for skipping RFI flagging in the pipeline?
-How to plot phase vs. time in step 17?
-Things we want to comment in the Github issue (tentatively):
-Any errors (and warnings if you believe they are important) in ‘By Task’: note the step number, post screenshots or copy&paste the error/warning messages.
-Any unusual behaviors in the plots in steps 13 and 17, e.g., curves not flat, outliers: post screenshots and note the step number, and note the antenna/spw id if possible.
-Any unusually large fractions of flagging: note the flagged source name (BP cal, phase cal, or the science targets) and antenna/spw id, and post screenshots.
-Anything else that is unusual/suspicious: briefly describe the issues and post screenshots if possible.
-Don’t worry when you are not sure if it is ‘unusual’ or not, just comment on it whenever you have questions, and we will discuss it together in our DR meetings…
+# Other notes:
+- In ‘15. RFI Flagging’: If a file with continuum regions is specified, then the task will only flag those spw and frequency ranges per the pipeline spectral line heuristics. – is this what we need for skipping RFI flagging in the pipeline?
+- How to plot phase vs. time in step 17?
+
+# Things we want to comment in the Github issue (tentatively):
+- Any errors (and warnings if you believe they are important) in ‘By Task’: note the step number, post screenshots or copy&paste the error/warning messages.
+- Any unusual behaviors in the plots in steps 13 and 17, e.g., curves not flat, outliers: post screenshots and note the step number, and note the antenna/spw id if possible.
+- Any unusually large fractions of flagging: note the flagged source name (BP cal, phase cal, or the science targets) and antenna/spw id, and post screenshots.
+- Anything else that is unusual/suspicious: briefly describe the issues and post screenshots if possible.
+- Don’t worry when you are not sure if it is ‘unusual’ or not, just comment on it whenever you have questions, and we will discuss it together in our DR meetings…
