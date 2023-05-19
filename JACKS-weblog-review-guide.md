@@ -65,11 +65,11 @@ Examples:
 |![](https://github.com/xinglunju/randomstuff/blob/main/Screenshot%202023-05-19%20at%2022.47.54.png)|
 |-|
 
-# Other notes:
+# Other notes
 - In ‘15. RFI Flagging’: If a file with continuum regions is specified, then the task will only flag those spw and frequency ranges per the pipeline spectral line heuristics. – is this what we need for skipping RFI flagging in the pipeline?
 - How to plot phase vs. time in step 17?
 
-# Things we want to comment in the Github issue (tentatively):
+# Things we want to comment in the Github issue (tentatively)
 - Any errors (and warnings if you believe they are important) in ‘By Task’: note the step number, post screenshots or copy&paste the error/warning messages.
 - Any unusual behaviors in the plots in steps 13 and 17, e.g., curves not flat, outliers: post screenshots and note the step number, and note the antenna/spw id if possible.
 - Any unusually large fractions of flagging: note the flagged source name (BP cal, phase cal, or the science targets) and antenna/spw id, and post screenshots.
