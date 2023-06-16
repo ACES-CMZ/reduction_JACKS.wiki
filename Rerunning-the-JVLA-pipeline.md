@@ -15,7 +15,7 @@ The proper CASA version to use can be found in the weblog (either through corres
 ![image](https://github.com/ACES-CMZ/reduction_JACKS/assets/3944252/55b3f18d-b320-4baa-baec-245adedebc9f)
 In the example above, we have:
 - skipped Hanning smoothing (hifv_hanning), because we do not want to scrifice spectral resolution. We may bin the channels later.
-- skipped RFI flagging (hifv_checkflag), because we do not unintentionally flag out lines (e.g., H2O masers).
+- skipped RFI flagging (hifv_checkflag), because we do not want to unintentionally flag out lines (e.g., H2O masers).
 - skipped adjusting data weights (hifv_statwt), because we do not give lower weights to spectral line data that have higher rms.
 
 # Adding imaging tasks to the pipeline
