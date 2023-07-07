@@ -15,7 +15,7 @@ You need to download the raw data in the SDM format from [the NRAO data archive]
 
 - Among the observations, only those with some 73 scans and sizes of 500 to 600 GB are successful scientific data. You can click the leftmost icon and select one or more observations, and then click the 'Download' button.
 
-- In the next interface, you may to choose what data format to download. Since we want to rerun the pipeline from the beginning, here we may choose the raw (uncalibrated) data in SDM-BDF format:
+- In the next interface, you may choose what data format to download. Since we want to rerun the pipeline from the beginning, here we may choose the raw (uncalibrated) data in SDM-BDF format:
 ![image](https://github.com/ACES-CMZ/reduction_JACKS/assets/3944252/bef1acf7-18a9-41fa-aa84-e17cfcbb6e8e)
 
 - You will receive an email once the data processing is done. Follow the link in the email to download the raw data.
