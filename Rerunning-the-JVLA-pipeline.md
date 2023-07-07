@@ -1,9 +1,24 @@
-# How to find the pipeline script?
-You may download the 'cals' package from [the NRAO data archive](https://data.nrao.edu/portal/#/) (the green icon below), which is about 1 GB for each JACKS SB. Unpacking it, you will find a CASA script called 'casa_pipescript.py'. This is the script we need. 
+# Find the pipeline script
+
+- (Recommended) You may download a template in [our github repo](https://github.com/ACES-CMZ/reduction_JACKS/blob/main/pipeline_scripts/casa_pipescript.py). Be sure to define 'myvis' to the dataset you are working on.
+- Alternatively, you may download the 'cals' package from [the NRAO data archive](https://data.nrao.edu/portal/#/) (the green icon below), which is about 1 GB for each JACKS SB. Unpacking it, you will find a CASA script called 'casa_pipescript.py'. This is the script we need. 
 (Other files in the unpacked tarball include the weblog, calibration tables, and things needed for restoring the calibrated MS.)
 ![image](https://github.com/ACES-CMZ/reduction_JACKS/assets/3944252/818a7e15-63a9-48e4-a704-437c87204ebe)
 
-Alternatively, you may create your own script from scratch, see [this](https://science.nrao.edu/facilities/vla/data-processing/pipeline#section-15). The same script should work for any VLA data, with a correct definition of the 'mySDM' variable.
+- Alternatively, you may create your own script from scratch, see [this](https://science.nrao.edu/facilities/vla/data-processing/pipeline#section-15). The same script should work for any VLA data, with a correct definition of the 'mySDM' variable.
+
+# Download the raw data
+
+You need to download the raw data in the SDM format from [the NRAO data archive](https://data.nrao.edu/portal/#/). 
+- Search for the project code '22B-193' in the search bar. You will see a list of observations like this:
+![image](https://github.com/ACES-CMZ/reduction_JACKS/assets/3944252/d062b757-37b0-4d3f-b754-8c5f542723ba)
+
+- Among the observations, only those with some 73 scans and sizes of 500 to 600 GB are successful scientific data. You can click the leftmost icon and select one or more observations, and then click the 'Download' button.
+
+- In the next interface, you may to choose what data format to download. Since we want to rerun the pipeline from the beginning, here we may choose the raw (uncalibrated) data in SDM-BDF format:
+![image](https://github.com/ACES-CMZ/reduction_JACKS/assets/3944252/bef1acf7-18a9-41fa-aa84-e17cfcbb6e8e)
+
+- You will receive an email once the data processing is done. Follow the link in the email to download the raw data.
 
 # Which CASA version to use
 
@@ -19,8 +34,10 @@ In the example above, we have:
 - skipped RFI flagging (hifv_checkflag), because we do not want to unintentionally flag out lines (e.g., H2O masers).
 - skipped adjusting data weights (hifv_statwt), because we do not give lower weights to spectral line data that have higher rms.
 
+In the template in [our github repo](https://github.com/ACES-CMZ/reduction_JACKS/blob/main/pipeline_scripts/casa_pipescript.py), the stages have been properly commented out.
+
 # Adding imaging tasks to the pipeline
-TBD... Current VLA imaging pipeline only produces continuum images.
+Current VLA imaging pipeline only produces continuum images of single pointings (see [VLA imaging pipeline](https://science.nrao.edu/facilities/vla/data-processing/pipeline/VIPL)). Therefore, we have to creat our own imaging script (TBD).
 
 # References
 - [VLA calibration pipeline](https://science.nrao.edu/facilities/vla/data-processing/pipeline)
