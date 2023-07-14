@@ -36,12 +36,15 @@ In the example above, we have:
 
 In the template in [our github repo](https://github.com/ACES-CMZ/reduction_JACKS/blob/main/pipeline_scripts/casa_pipescript.py), the stages have been properly commented out.
 
-# Adding imaging tasks to the pipeline
+# Imaging the continuum
 Current VLA imaging pipeline only produces continuum images of single pointings (see [VLA imaging pipeline](https://science.nrao.edu/facilities/vla/data-processing/pipeline/VIPL)). Therefore, we have to creat our own imaging script.
 
-In the [template script for continuum imaging ](https://github.com/ACES-CMZ/reduction_JACKS/blob/main/pipeline_scripts/scriptForImaging_JACKS_CONT.py), we take only the broad SPWs (128 MHz) and use the [mtmtf algorithm](https://casadocs.readthedocs.io/en/stable/notebooks/synthesis_imaging.html#Options-in-CASA-for-wideband-imaging) to produce a continuum image. However the flagging is tricky, and is specific to each SB. We may simply comment out all the 'flagdata' lines to produce a first-look image.
+In the [template script for continuum imaging](https://github.com/ACES-CMZ/reduction_JACKS/blob/main/pipeline_scripts/scriptForImaging_JACKS_CONT.py), we take only the broad SPWs (128 MHz) and use the [mtmtf algorithm](https://casadocs.readthedocs.io/en/stable/notebooks/synthesis_imaging.html#Options-in-CASA-for-wideband-imaging) to produce a continuum image. However the flagging is tricky, and is specific to each SB. We may simply comment out all the 'flagdata' lines to produce a first-look image.
 
-TBD: imaging script for lines
+The script makes use of the analysisutils package, which can be downloaded from [here](https://casaguides.nrao.edu/index.php?title=Analysis_Utilities).
+
+# Imaging the spectral lines
+TBD
 
 # References
 - [VLA calibration pipeline](https://science.nrao.edu/facilities/vla/data-processing/pipeline)
