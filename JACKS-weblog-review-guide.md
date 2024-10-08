@@ -75,3 +75,6 @@ Examples:
 - Any unusually large fractions of flagging: note the flagged source name (BP cal, phase cal, or the science targets) and antenna/spw id, and post screenshots.
 - Anything else that is unusual/suspicious: briefly describe the issues and post screenshots if possible.
 - Don’t worry when you are not sure if it is ‘unusual’ or not, just comment on it whenever you have questions, and we will discuss it together in our DR meetings…
+
+# Other Resources
+- https://casaguides.nrao.edu/index.php/VLA-S-CASA_Pipeline-CASA6.5.4#By_Task_Screen:_Overview_of_the_Pipeline_Heuristic_Stages
