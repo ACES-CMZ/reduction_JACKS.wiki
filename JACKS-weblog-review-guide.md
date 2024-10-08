@@ -1,5 +1,6 @@
 
 Very useful QA guidelines from ACES: https://github.com/ACES-CMZ/reduction_ACES/wiki/ACES-data-QA-guide
+
 Useful NRAO Weblog Guide: https://casaguides.nrao.edu/index.php/VLA-S-CASA_Pipeline-CASA6.5.4#By_Task_Screen:_Overview_of_the_Pipeline_Heuristic_Stages
 
 ***
