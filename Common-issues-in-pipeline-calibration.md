@@ -4,11 +4,12 @@ Some of them may be safely ignored. Some may suggest severe problems and the cor
 
 ## Low amplitude of certain antennas in amp vs. freq and amp vs. time solutions
 
-#### Plots
+**Plots**
+
 From [#26](https://github.com/ACES-CMZ/reduction_JACKS/issues/26)
 
 ![image](https://github.com/user-attachments/assets/2a6c2edd-becb-461e-81c2-f8594e42a2c1)
 ![image](https://github.com/user-attachments/assets/f5fbc580-e01d-47bc-8bc5-cafd338fad00)
 
-#### Potential reasons:
+**Potential reasons**
  - Poor pointing of the antenna?
