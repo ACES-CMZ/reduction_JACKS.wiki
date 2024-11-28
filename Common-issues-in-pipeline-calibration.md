@@ -2,7 +2,7 @@ Here we list some common issues that we found in NRAO pipeline calibration of th
 
 Some of them may be safely ignored. Some may suggest severe problems and the corresonding data have to be flagged.
 
-## Low amplitude in amp vs. freq and amp vs. time solutions
+## Low amplitude of certain antennas in amp vs. freq and amp vs. time solutions
 
 #### Plots
 From [#26](https://github.com/ACES-CMZ/reduction_JACKS/issues/26)
