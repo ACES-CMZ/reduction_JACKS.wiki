@@ -2,6 +2,8 @@ Here we list some common issues that we found in NRAO pipeline calibration of th
 
 Some of them may be safely ignored. Some may suggest severe problems and the corresonding data have to be flagged.
 
+A very helpful summary from NRAO: https://casaguides.nrao.edu/index.php?title=Pipeline:_Frequent_VLA_problems
+
 ## Low amplitude of certain antennas in amp vs. freq and amp vs. time solutions
 
 **Plots**
